@@ -15,6 +15,7 @@ _New features & enhancements_
     - Items already downloaded
     - Items that don't need to be refreshed
   - Better messaging after failures (e.g. "resume" not "start over")
+  - Implement [React error boundaries](https://github.com/bvaughn/react-error-boundary)
 
 ## Testing
 
@@ -43,3 +44,12 @@ _Creating a publicly accessible, hosted version of the application_
       - Verify Domain Ownership
       - Restricted Scope? -> Security Assessment
     - Google Photos APIs integration review (details supplied upon acceptance into the [Google Photos partner program](https://developers.google.com/photos/partner-program/overview)
+
+# Code Quality
+
+- Refactor similarity map + groups, &  tests
+- Python typing
+  - mediaItem
+  - Other typing errors
+- CSS cleanup
+- Split up React components
