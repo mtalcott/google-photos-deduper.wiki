@@ -2,7 +2,7 @@
 
 ## Features
 
-New features & enhancements
+_New features & enhancements_
 
 - Basic filtering & sorting (https://github.com/mtalcott/google-photos-deduper/issues/7)
 - Improve duplicate detection model accuracy (https://github.com/mtalcott/google-photos-deduper/issues/27)
@@ -18,7 +18,7 @@ New features & enhancements
 
 ## Testing
 
-Automated testing improvements
+_Automated testing improvements_
 
 - E2E
 - Integration/API
@@ -28,7 +28,7 @@ Automated testing improvements
 
 ## Hosted App
 
-Creating a publicly accessible, hosted version of the application
+_Creating a publicly accessible, hosted version of the application_
 
 - Cloud hosting
   - Filesystem storage -> AWS S3 / GCP's Google Storage
