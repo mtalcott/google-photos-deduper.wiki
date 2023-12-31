@@ -1,6 +1,4 @@
-# Roadmap
-
-## Features
+# Features
 
 _New features & enhancements_
 
@@ -16,7 +14,7 @@ _New features & enhancements_
     - Items that don't need to be refreshed
   - Better messaging after failures (e.g. "resume" not "start over")
 
-## Testing
+# Testing
 
 _Automated testing improvements_
 
@@ -26,7 +24,7 @@ _Automated testing improvements_
   - React
   - Python
 
-## Hosted App
+# Hosted App
 
 _Creating a publicly accessible, hosted version of the application_
 
