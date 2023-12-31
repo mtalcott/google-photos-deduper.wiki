@@ -2,6 +2,8 @@
 
 ## Features
 
+New features & enhancements
+
 - Basic filtering & sorting (https://github.com/mtalcott/google-photos-deduper/issues/7)
 - Improve duplicate detection model accuracy (https://github.com/mtalcott/google-photos-deduper/issues/27)
 - Handle all potential media item types
