@@ -45,7 +45,7 @@ _Creating a publicly accessible, hosted version of the application_
       - Restricted Scope? -> Security Assessment
     - Google Photos APIs integration review (details supplied upon acceptance into the [Google Photos partner program](https://developers.google.com/photos/partner-program/overview)
 
-# Code Quality
+## Code Quality
 
 - Refactor similarity map + groups, &  tests
 - Python typing
